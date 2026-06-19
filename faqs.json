@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the CodeAlpha internship?",
+    "answer": "CodeAlpha's internship is a remote, project-based program where you complete real-world tasks in your chosen domain (like AI, Web Dev, etc.) to gain hands-on experience and earn a certificate."
+  },
+  {
+    "question": "How many tasks do I need to complete?",
+    "answer": "You need to complete a minimum of 2 or 3 tasks from the task list of your domain to be eligible for the completion certificate."
+  },
+  {
+    "question": "What happens if I only submit one task?",
+    "answer": "Submitting only one task is considered incomplete, and a certificate will not be issued in that case."
+  },
+  {
+    "question": "How do I submit my completed task?",
+    "answer": "You must submit your completed task through the Submission Form shared in your respective WhatsApp group. Follow the form instructions carefully."
+  },
+  {
+    "question": "Where should I upload my source code?",
+    "answer": "Upload your complete source code to GitHub in a repository named CodeAlpha_ProjectName."
+  },
+  {
+    "question": "Do I need to post on LinkedIn?",
+    "answer": "Yes, you should share your internship status on LinkedIn tagging @CodeAlpha, and also post a video explanation of your project with the GitHub repo link."
+  },
+  {
+    "question": "What certificates will I receive?",
+    "answer": "You will receive an Internship Offer Letter, a QR-verified Completion Certificate, and a Unique ID Certificate. A Letter of Recommendation may also be given based on performance."
+  },
+  {
+    "question": "How can I contact CodeAlpha for support?",
+    "answer": "You can reach out via WhatsApp at +91 9336576683 or email services@codealpha.tech / services.codealpha@gmail.com."
+  },
+  {
+    "question": "Is there job placement support?",
+    "answer": "Yes, CodeAlpha offers job opportunities, placement support, and resume building support to interns."
+  },
+  {
+    "question": "What is the website for CodeAlpha?",
+    "answer": "The official website is www.codealpha.tech."
+  }
+]
